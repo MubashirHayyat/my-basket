@@ -1,0 +1,45 @@
+[
+  {
+    "id": "cat1",
+    "name": "Drinkware",
+    "description": "Reusable bottles, cups, and drink containers",
+    "icon": "local_drink",
+    "productCount": 3
+  },
+  {
+    "id": "cat2",
+    "name": "Bags & Accessories",
+    "description": "Tote bags, produce bags, and reusable accessories",
+    "icon": "shopping_bag",
+    "productCount": 2
+  },
+  {
+    "id": "cat3",
+    "name": "Food Storage",
+    "description": "Containers, wraps, and storage solutions",
+    "icon": "kitchen",
+    "productCount": 3
+  },
+  {
+    "id": "cat4",
+    "name": "Personal Care",
+    "description": "Eco-friendly personal hygiene products",
+    "icon": "spa",
+    "productCount": 2
+  },
+  {
+    "id": "cat5",
+    "name": "Home & Cleaning",
+    "description": "Sustainable home and cleaning products",
+    "icon": "home",
+    "productCount": 1
+  },
+  {
+    "id": "cat6",
+    "name": "Kitchenware",
+    "description": "Reusable kitchen tools and cookware",
+    "icon": "restaurant",
+    "productCount": 1
+  }
+]
+
